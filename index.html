@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pera Meydan</title>
+<meta name="claude:search" content="Pera Meydan ofis ve dükkan projesinin tanıtım sitesi: dış, iç ve gece görünümleri, blok ve kat seçilen tıklanabilir kat planı, 360 derece ofis turu ve isteğe bağlı 3D gezinti. Koyu zeminli, ince serif başlıklı, büyük görselli bir gayrimenkul proje sitesi; kat planı gezgini ve sanal tur olarak da kullanılır.">
+<meta name="description" content="Pera Meydan, Onikişubat, Kahramanmaraş: iki ofis bloğu, meydan dükkanları ve ana yol dükkanları.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bulvar.jpg" imagesrcset="img/k_bulvar.jpg 960w, img/bulvar.jpg 1920w" imagesizes="100vw">
+<style>
+:root{--ink:#f4efe7;--mute:rgba(244,239,231,.64);--faint:rgba(244,239,231,.38);--glass:rgba(24,21,18,.84);--glass2:rgba(24,21,18,.94);--line:rgba(255,240,220,.13);--acc:#d2ab72;--acc2:#b9895a;
+ --bg:#14110f;--stone:#d9d5ce;--dark:#1d1916;--pad:max(5vw,18px);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+a{color:inherit}
+#site img{display:block;width:100%;height:100%;object-fit:cover}
+#site h1,#site h2,#site h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+#site h2{font-size:clamp(34px,4.4vw,54px)}
+.wrap{max-width:1280px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) var(--pad)}
+.lead{max-width:60ch;color:var(--mute);margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:26px;border:1px solid rgba(244,239,231,.4);background:transparent;text-decoration:none;font-size:15px;font-weight:500;transition:background .2s}
+.btn:hover{background:rgba(244,239,231,.12)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#1b140c}.btn.p:hover{background:#dfbd8a}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* header */
+#top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 var(--pad);height:68px;background:var(--bg);border-bottom:1px solid var(--line)}
+#top .logo{font:400 28px/1 'Cormorant Garamond',serif;text-decoration:none;white-space:nowrap}
+#top nav{display:flex;gap:26px;font-size:15px}
+#top nav a{text-decoration:none;color:var(--mute);padding:12px 0;white-space:nowrap}#top nav a:hover{color:var(--ink)}
+#mb{display:none;background:none;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 18px;font-size:14px}
+/* hero */
+#hero{position:relative;height:min(calc(100svh - 68px),860px);min-height:460px;background:#2a2521}
+#hero::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,13,11,.86),rgba(16,13,11,.25) 46%,transparent 70%)}
+#hero div{position:absolute;z-index:1;left:var(--pad);right:var(--pad);bottom:clamp(24px,3.4vw,44px);max-width:1280px;margin:0 auto}
+#hero h1{font-size:clamp(46px,6vw,78px);font-weight:400;line-height:1}
+#hero p{margin:8px 0 0;max-width:80ch;font-size:clamp(16px,1.5vw,19px);color:rgba(244,239,231,.88)}
+/* project */
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.two figure{margin:0;aspect-ratio:16/10;overflow:hidden;border-radius:4px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 0;padding:0}
+.nums div{border-top:1px solid rgba(244,239,231,.28);padding-top:12px}
+.nums dt{font:300 clamp(44px,5vw,66px)/1 'Cormorant Garamond',serif;color:var(--acc)}
+.nums dd{margin:4px 0 0;color:var(--mute);font-size:15px}
+.ul{list-style:none;margin:clamp(40px,6vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.ul li{border-top:1px solid var(--line);padding-top:14px}
+.ul b{display:block;font:400 23px/1.15 'Cormorant Garamond',serif}.ul span{display:block;color:var(--mute);font-size:14.5px;margin-top:6px}
+/* gallery */
+#gorunumler{background:var(--dark)}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 20px;border-radius:24px;border:1px solid rgba(128,118,106,.45);background:transparent;font-size:15px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#1a1612;border-color:var(--ink)}
+#gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+#gal button{position:relative;grid-column:span 2;aspect-ratio:16/10;padding:0;border:0;border-radius:4px;overflow:hidden;background:#2a2521;text-align:left}
+#gal button.w{grid-column:span 3}#gal button.x{grid-column:span 6;aspect-ratio:21/9}
+#gal img{transition:transform .5s}#gal button:hover img{transform:scale(1.03)}
+#gal span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;font-weight:500;font-size:15px;background:linear-gradient(0deg,rgba(14,11,9,.82),transparent)}
+/* offices */
+#ofisler{background:var(--stone);color:#1f1b18}
+#ofisler .lead{color:#5a534b}
+#ofisler .tabs button{border-color:#a59e94}#ofisler .tabs button[aria-pressed=true]{background:#1f1b18;color:#f4efe7;border-color:#1f1b18}
+.pick{display:flex;flex-wrap:wrap;gap:14px 34px;margin:30px 0 18px}
+#plan{overflow-x:auto}
+#plan svg{display:block;width:100%;min-width:640px;height:auto}
+#plan .u{cursor:pointer;outline:none}
+#plan .u .f{fill:#efece7;transition:fill .15s}#plan .u:hover .f,#plan .u:focus-visible .f{fill:#e6d2b2}
+#plan .u.on .f{fill:#d2ab72}
+#plan.sel .u:not(.on){opacity:.42}
+#plan .b{fill:#c9c3b9}#plan .w{fill:#2a2521}#plan .g{stroke:#7f99a3;stroke-width:.09}
+#plan text{font:600 1px Manrope,sans-serif;fill:#1f1b18;text-anchor:middle;pointer-events:none}
+#plan .rn{font:500 .42px Manrope,sans-serif;fill:#3b3129}
+#det{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;border-top:1px solid #a59e94;margin-top:22px;padding-top:22px;min-height:104px}
+#det h3{font-size:38px}#det p{margin:4px 0 0;color:#5a534b}
+#det .m{display:flex;gap:34px}#det .m b{display:block;font:400 34px/1 'Cormorant Garamond',serif}#det .m span{font-size:14px;color:#5a534b}
+#det .btns{margin:0}#det .btn{border-color:#1f1b18}#det .btn:hover{background:rgba(0,0,0,.08)}#det .btn.p{background:#1f1b18;color:#f4efe7}#det .btn.p:hover{background:#3a332d}
+/* tour + 3d */
+.pic{position:relative;min-height:min(74vh,640px);display:flex;align-items:end;padding:clamp(40px,6vw,80px) var(--pad);background:#2a2521;overflow:hidden}
+#site .pic>img{position:absolute;inset:0}
+.pic::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,13,11,.84),rgba(16,13,11,.28) 62%,transparent)}
+.pic .wrap{position:relative;z-index:1;width:100%}
+.pic .lead{color:rgba(244,239,231,.86);max-width:46ch}
+footer{padding:44px var(--pad) 56px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between}
+footer b{font:400 26px/1 'Cormorant Garamond',serif;color:var(--ink);display:block;margin-bottom:6px}footer p{margin:0;max-width:70ch}
+/* lightbox */
+#lbx{position:fixed;inset:0;z-index:40;background:#0e0c0a;display:none;flex-direction:column}
+#lbx.on{display:flex}
+#lbx .im{flex:1;min-height:0;display:grid;place-items:center;padding:10px}#lbx .im img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+#lbx .br{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px 18px}
+#lbx p{margin:0;font:400 24px/1.1 'Cormorant Garamond',serif}#lbx .br div{display:flex;gap:8px}
+#lbx button,#tv .cl{min-height:44px;padding:0 18px;border-radius:24px;border:1px solid rgba(244,239,231,.35);background:rgba(24,21,18,.84);font-size:14px}
+/* 360 */
+#tv{position:fixed;inset:0;z-index:45;background:#0e0c0a;display:none;overflow:hidden}#tv.on{display:block}
+#tv canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#tv canvas:active{cursor:grabbing}
+#tv .hp{position:absolute;left:0;top:0;background:none;border:0;padding:6px;color:#fff;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:13px;white-space:nowrap}
+#tv .hp i{width:42px;height:42px;border-radius:50%;border:2px solid #fff;background:rgba(20,16,12,.62);display:grid;place-items:center}#tv .hp i::before{content:'';width:10px;height:10px;border-top:2px solid #fff;border-right:2px solid #fff;transform:translateY(2px) rotate(-45deg)}
+#tv .hp span{background:rgba(20,16,12,.76);padding:3px 11px;border-radius:20px}
+#tv .cl{position:absolute;right:18px;top:16px}
+#tv .ft{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 20px;text-align:center;background:linear-gradient(0deg,rgba(11,9,7,.7),transparent);pointer-events:none}
+#tv .ft b{display:block;font:300 clamp(32px,5vw,50px)/1 'Cormorant Garamond',serif;margin-bottom:14px}
+#tv .ch{display:flex;gap:6px;overflow-x:auto;max-width:max-content;margin:0 auto;pointer-events:auto;scrollbar-width:none}
+#tv .ch button{flex:none;min-height:44px;padding:0 16px;border-radius:24px;border:1px solid rgba(255,255,255,.28);background:rgba(20,16,12,.72);font-size:14px}#tv .ch button[aria-pressed=true]{background:var(--ink);color:#1a1612}
+#tv .ld{position:absolute;inset:0;background:#0e0c0a;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s;color:var(--mute)}#tv .ld.on{opacity:1}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #mb{display:block}#top nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px var(--pad) 14px}#top.o nav{display:flex}#top nav a{border-bottom:1px solid var(--line)}}
+@media(max-width:640px){#gal button,#gal button.w,#gal button.x{grid-column:span 6;aspect-ratio:16/10}.pic::after{background:linear-gradient(0deg,rgba(16,13,11,.9),rgba(16,13,11,.2))}#hero .btn{flex:1 1 100%}.nums dd{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#gal img{transition:none}}
+/* 3D layer */
+:root{--ink:#f4efe7;--mute:rgba(244,239,231,.64);--faint:rgba(244,239,231,.38);--glass:rgba(24,21,18,.84);--glass2:rgba(24,21,18,.94);--line:rgba(255,240,220,.13);--acc:#d2ab72;--acc2:#b9895a}
+body.d3{overflow:hidden}
+#d3{position:fixed;inset:0;z-index:50;background:#0e0c0a;color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;display:none}body.d3 #d3{display:block}
+button:focus-visible,input:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300}
+.panel{position:fixed;background:var(--glass);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.28)}
+.hide{opacity:0!important;pointer-events:none!important;transform:translateY(8px)}
+.fadeable{transition:opacity .6s ease,transform .6s ease}
+#brand{position:fixed;left:28px;top:18px;z-index:8;background:none;border:0;padding:0;text-align:left}#brand:hover span{color:var(--ink)}
+#brand b{display:block;font:300 30px/1 'Cormorant Garamond',serif;letter-spacing:.02em}
+#brand span{font-size:12px;color:var(--mute);letter-spacing:.04em}
+#crumb{position:fixed;top:26px;left:50%;transform:translateX(-50%);z-index:5;font-size:12.5px;color:var(--mute);display:flex;gap:8px;align-items:center;white-space:nowrap}
+#crumb button{background:none;border:0;padding:4px 2px;color:var(--mute)}
+#crumb button:hover{color:var(--ink)}
+#crumb i{font-style:normal;color:var(--faint)}
+#crumb b{font-weight:500;color:var(--ink)}
+#blocks{left:24px;top:96px;width:268px;padding:14px;z-index:5}
+#blocks h3,#floors h3{margin:2px 6px 10px;font:400 13px/1.2 Manrope;color:var(--mute);letter-spacing:.04em}
+.bl{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:10px 10px}
+.bl:hover,.bl.on{background:rgba(255,240,220,.08)}
+.bl b{display:block;font:400 19px/1.15 'Cormorant Garamond',serif}
+.bl span{font-size:12px;color:var(--mute)}
+.bl em{font-style:normal;color:var(--acc);font-size:12px;align-self:center}
+#floors{right:24px;top:50%;transform:translateY(-50%);width:230px;padding:14px;z-index:5;max-height:80vh;overflow:auto}
+#floors.hide{transform:translateY(-48%)}
+#floors .t{font:300 26px/1.1 'Cormorant Garamond',serif;margin:0 6px 2px}
+#floors .s{margin:0 6px 12px;font-size:12px;color:var(--mute)}
+.fl{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px 8px;font-size:13.5px;text-align:left}
+.fl:hover{background:rgba(255,240,220,.06)}
+.fl.on{color:var(--acc)}
+.fl small{color:var(--faint);font-size:11.5px}
+.ghost{display:block;width:100%;margin-top:10px;background:rgba(255,240,220,.06);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12.5px;color:var(--mute)}
+.ghost:hover{color:var(--ink)}
+#card{left:24px;bottom:96px;width:330px;padding:20px 20px 18px;z-index:7;max-height:calc(100vh - 210px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(255,240,220,.28) transparent}
+#card .x{position:absolute;right:12px;top:10px;background:none;border:0;font-size:22px;color:var(--mute);width:36px;height:36px}
+#card h2{margin:0;font:300 38px/1 'Cormorant Garamond',serif}
+#card .sub{color:var(--mute);font-size:12.5px;margin:6px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chips span{border:1px solid var(--line);border-radius:30px;padding:4px 11px;font-size:12px;color:var(--ink)}
+.chips span.a{border-color:rgba(210,171,114,.55);color:var(--acc)}
+.rooms{list-style:none;margin:0 0 14px;padding:0}
+.rooms li{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px}
+.rooms li span:last-child{color:var(--mute);font-variant-numeric:tabular-nums}
+.cta{width:100%;background:linear-gradient(180deg,#d9b37b,#b98d58);color:#1b140c;border:0;border-radius:12px;padding:13px;font-weight:600;letter-spacing:.03em;font-size:13.5px}
+.cta:hover{filter:brightness(1.07)}
+.note{font-size:11.5px;color:var(--faint);margin:10px 0 0}
+#time{left:50%;bottom:22px;transform:translateX(-50%);width:min(440px,calc(100vw - 40px));padding:12px 18px 10px;z-index:5}
+#time.hide{transform:translate(-50%,8px)}
+#time .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+#time .row b{font:400 19px/1 'Cormorant Garamond',serif}
+#time .row span{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+#time input{width:100%;-webkit-appearance:none;appearance:none;height:28px;background:transparent;margin:0}
+#time input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,#9fc3e6,#f0d6a0 38%,#e58a54 58%,#27325a 78%,#0d1226)}
+#time input::-moz-range-track{height:2px;background:linear-gradient(90deg,#9fc3e6,#f0d6a0 38%,#e58a54 58%,#27325a 78%,#0d1226)}
+#time input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#f4efe7;margin-top:-8px;box-shadow:0 0 0 5px rgba(244,239,231,.15)}
+#time input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#f4efe7;border:0}
+#time .ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--faint)}
+#time .ticks button{background:none;border:0;padding:2px 0;color:var(--faint);font-size:11px}
+#time .ticks button:hover{color:var(--ink)}
+#tip{position:fixed;z-index:8;pointer-events:none;padding:8px 12px;border-radius:10px;background:var(--glass2);border:1px solid var(--line);font-size:12px;transform:translate(14px,14px);white-space:nowrap}
+#tip b{display:block;font:400 17px/1.1 'Cormorant Garamond',serif}
+#tip span{color:var(--mute)}
+#marks{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.hs{position:absolute;left:0;top:0;pointer-events:auto;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid rgba(255,240,220,.7);background:rgba(20,16,12,.78);font:500 12px/32px Manrope;text-align:center;color:#fff;transition:background .2s;padding:0}
+.hs.dim{background:rgba(20,16,12,.32);border-color:rgba(255,240,220,.32);color:rgba(255,255,255,.72)}
+.hs:hover,.hs.on{background:var(--acc);color:#1b140c;border-color:var(--acc)}
+@media (max-width:767px){.hs{width:27px;height:27px;margin:-13.5px 0 0 -13.5px;line-height:25px}}
+.lb{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;text-align:center;white-space:nowrap}
+.lb span{display:block;font:400 15px/1.1 'Cormorant Garamond',serif;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.lb small{font-size:10.5px;color:rgba(255,255,255,.86);text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.lb:not(.far)::before{content:'';position:absolute;inset:-5px -10px 18px;border-radius:9px;background:rgba(24,20,16,.6);z-index:-1}
+.lb.far span{padding:6px 12px 7px;border-radius:10px;background:rgba(24,22,19,.62)}
+@media (max-width:767px){.lb:not(.far) span{font-size:12px}.lb:not(.far) small{display:none}.lb:not(.far)::before{inset:-3px -6px 10px}.lb:not(.far) i{height:8px!important}}
+.lb i{display:block;width:1px;height:16px;margin:4px auto 0;background:rgba(255,255,255,.55)}
+#tour{position:fixed;left:0;right:0;bottom:0;z-index:7;padding:0 24px 22px;text-align:center;pointer-events:none}
+#tour .room{font:300 clamp(34px,5vw,54px)/1 'Cormorant Garamond',serif;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+#tour .meta{font-size:12.5px;color:rgba(255,255,255,.78);margin:8px 0 16px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+#prog{display:flex;gap:4px;max-width:680px;margin:0 auto;pointer-events:auto}
+#prog button{flex:1;height:22px;background:none;border:0;padding:10px 0;position:relative}
+#prog button i{position:absolute;left:0;right:0;top:10px;height:2px;background:rgba(255,255,255,.25);overflow:hidden}
+#prog button i b{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff}
+#tour .ctl{display:flex;justify-content:center;gap:10px;margin-top:12px;pointer-events:auto}
+#tour .ctl button{background:rgba(20,16,12,.45);border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:9px 18px;font-size:12.5px}
+#tour .hint{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:10px}
+#tour.pn::before{content:'';position:absolute;inset:-60px 0 0;z-index:-1;background:linear-gradient(0deg,rgba(11,9,7,.62),transparent)}
+#tour.pn #prog{max-width:none;width:max-content;max-width:100%;gap:6px;overflow-x:auto;scrollbar-width:none}#tour.pn #prog::-webkit-scrollbar{display:none}
+#tour.pn #prog button{flex:0 0 auto;height:auto;min-height:38px;padding:0 16px;border-radius:30px;font-size:12.5px;white-space:nowrap;color:var(--ink);background:rgba(20,16,12,.5);border:1px solid rgba(255,255,255,.2)}
+#tour.pn #prog button.on{background:var(--ink);color:#1a1612}
+.pm{position:absolute;left:0;top:0;pointer-events:auto;background:none;border:0;padding:6px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;white-space:nowrap}
+.pm i{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,250,240,.95);background:rgba(20,16,12,.45);display:grid;place-items:center;transition:background .2s}
+.pm i::before{content:'';width:9px;height:9px;border-top:1.5px solid #fff;border-right:1.5px solid #fff;transform:translateY(2px) rotate(-45deg)}
+.pm span{font-size:12px;padding:4px 11px;border-radius:20px;background:rgba(20,16,12,.62)}
+#tour.pn #tprev,#tour.pn #tnext{display:none}
+.pm:hover i{background:var(--acc)}
+body.pano #c{cursor:grab}body.pano #c:active{cursor:grabbing}
+body.pano #vignette{display:none}
+#fade{position:fixed;inset:0;background:#0b0907;opacity:0;pointer-events:none;z-index:9;transition:opacity .45s ease}
+#loader{position:fixed;inset:0;z-index:20;background:#0e0c0a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity 1s}
+#loader b{font:300 46px/1 'Cormorant Garamond',serif}
+#loader .bar{width:200px;height:1px;background:rgba(255,255,255,.15)}
+#loader .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+#loader span{font-size:12px;color:var(--mute)}
+#legal{position:fixed;right:22px;bottom:16px;font-size:11px;color:var(--faint);z-index:3;max-width:270px;text-align:right}
+#vignette{position:fixed;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.35))}
+#views{right:24px;top:72px;width:268px;max-height:calc(100vh - 96px);overflow-y:auto;padding:14px 12px 10px;z-index:6;transition:opacity .4s ease,transform .4s ease}
+#views .hd{display:flex;justify-content:space-between;align-items:center;margin:0 6px 2px}
+#views .k{font-size:10.5px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase}
+#views h3{margin:0 6px 12px;font:300 26px/1.1 'Cormorant Garamond',serif}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);background:rgba(255,240,220,.06);border:1px solid var(--line);border-radius:20px;padding:3px 9px}
+.live i{width:6px;height:6px;border-radius:50%;background:#e5483b;box-shadow:0 0 0 0 rgba(229,72,59,.6);}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(229,72,59,.55)}70%{box-shadow:0 0 0 7px rgba(229,72,59,0)}100%{box-shadow:0 0 0 0 rgba(229,72,59,0)}}
+.vtabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(0,0,0,.22);border-radius:10px;padding:3px;margin:0 2px 8px}
+.vtabs button{background:none;border:0;border-radius:8px;padding:7px 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);transition:background .25s,color .25s}
+.vtabs button.on{background:var(--ink);color:#1a1612}
+.vr{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:8px 8px;transition:background .25s,color .25s}
+.vr:hover{background:rgba(255,240,220,.09)}
+.vr em{font-style:normal;flex:0 0 34px;height:34px;border-radius:8px;display:grid;place-items:center;font-size:11px;letter-spacing:.06em;color:var(--acc);border:1px solid var(--line);background:rgba(255,240,220,.04);transition:all .25s}
+.vr b{display:block;font-weight:500;font-size:13px;line-height:1.25}
+.vr small{display:block;font-size:11.5px;color:var(--faint);line-height:1.3}
+.vr.on{background:var(--ink);color:#1a1612}.vr.on small{color:rgba(26,22,18,.6)}.vr.on em{color:#1a1612;border-color:rgba(26,22,18,.2);background:rgba(26,22,18,.06)}
+#views .kb{margin:8px 8px 2px;font-size:11px;color:var(--faint)}
+#vdock{position:fixed;right:24px;top:20px;z-index:7;display:flex;gap:6px}
+#vbtn{display:flex;align-items:center;gap:8px;min-height:40px;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:12px}
+#vbtn:hover{background:var(--glass2)}
+#vcap{position:fixed;left:28px;bottom:28px;z-index:5;pointer-events:none;max-width:max(420px,calc(50vw - 260px));transition:opacity .4s ease,transform .4s ease}
+#vcap .k{font-size:11px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+#vcap h2{margin:4px 0 12px;font:300 clamp(32px,3.3vw,54px)/1.02 'Cormorant Garamond',serif;text-wrap:balance;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+#vcap .f{display:flex;gap:26px;flex-wrap:wrap}
+#vcap .f span{white-space:nowrap;font-size:13px;color:var(--ink);text-shadow:0 1px 10px rgba(0,0,0,.6);border-left:1px solid rgba(255,240,220,.35);padding-left:10px}
+#photo{position:fixed;inset:0;z-index:2;background:#0b0907;overflow:hidden;transition:opacity .35s ease;opacity:0;pointer-events:none}
+#photo .s{position:absolute;inset:0;overflow:hidden}
+#photo img{display:block;width:100%;height:100%;object-fit:cover}
+#photo::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(11,9,7,.72),transparent 34%),linear-gradient(180deg,rgba(11,9,7,.5),transparent 20%)}
+body.photo #photo{opacity:1;pointer-events:auto}
+body.photo #marks,body.photo #tip,body.photo #views .live{display:none}
+#pbtn{min-width:44px;min-height:40px;padding:0 12px;border-radius:30px;font-size:12px;color:var(--ink);background:var(--glass);border:1px solid var(--line)}
+#pbtn:hover{background:var(--glass2)}
+#phint{display:none}
+@media (max-width:1180px) and (min-width:761px){#vcap{bottom:118px;max-width:calc(100vw - 340px)}}
+@media (max-width:760px){
+ #views{right:10px;top:62px;width:min(264px,calc(100vw - 20px));max-height:calc(100dvh - 84px);padding:8px}
+ #views .hd,#views h3,#views .kb{display:none}
+ .vr{padding:5px 6px;min-height:40px}.vr small{display:none}.vr em{flex-basis:28px;height:28px}
+ #vcap{left:16px;right:16px;top:74px;bottom:auto;max-width:none}#vcap h2{font-size:30px;margin:2px 0 6px}#vcap .f{gap:12px}#vcap .f span{font-size:11.5px}
+ #vdock{right:10px;top:12px}#vbtn,#pbtn{padding:0 11px}
+ body.photo #phint{display:block;position:absolute;left:0;right:0;bottom:28px;z-index:1;text-align:center;font-size:13px;color:var(--ink);text-shadow:0 1px 8px rgba(0,0,0,.7)}
+ #photo .s{overflow-x:auto;scrollbar-width:none}#photo .s::-webkit-scrollbar{display:none}
+ #photo img{width:auto;max-width:none;min-width:100%}
+ body.vmob #crumb{display:none}
+ #brand{left:16px;top:14px}#brand b{font-size:24px}
+ #crumb{top:auto;bottom:calc(env(safe-area-inset-bottom) + 194px);font-size:11.5px;max-width:92vw;overflow:auto}
+ #blocks{left:10px;right:10px;top:auto;bottom:92px;width:auto;padding:8px;display:flex;overflow-x:auto;gap:4px;scroll-snap-type:x mandatory}
+ #blocks h3{display:none}#blist{display:flex;gap:6px}
+ .bl{flex:0 0 auto;width:auto;flex-direction:column;gap:0;scroll-snap-align:start;border:1px solid var(--line)}
+ .bl b{font-size:16px}.bl em{display:none}
+ #floors{right:10px;left:10px;top:auto;bottom:116px;transform:none;width:auto;max-height:none;display:flex;overflow-x:auto;gap:2px;padding:8px;align-items:center}
+ #floors.hide{transform:translateY(8px)}
+ #floors h3,#floors .s{display:none}#floors .t{font-size:18px;margin:0 8px;flex:0 0 auto}
+ .fl{flex:0 0 auto;width:auto;border:1px solid var(--line);border-radius:10px;margin:0 2px;padding:8px 10px;flex-direction:column;align-items:flex-start}
+ .ghost{flex:0 0 auto;width:auto;margin:0 0 0 6px}
+ #card{left:10px;right:10px;bottom:12px;width:auto;max-height:52vh}#card .ghost{width:100%;margin:10px 0 0}#d3:has(#card:not(.hide)) :is(#floors,#time,#crumb){display:none}
+ #time{bottom:12px;padding:8px 14px 6px}
+ #legal{display:none}
+}
+@media (prefers-reduced-motion:reduce){.fadeable,#fade{transition:none}}
+
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="site">
+<header id="top"><a class="logo" href="#proje-basi">Pera Meydan</a>
+ <button id="mb" aria-expanded="false" aria-controls="nav">Menü</button>
+ <nav id="nav"><a href="#proje">Proje</a><a href="#gorunumler">Görünümler</a><a href="#ofisler">Ofisler</a><a href="#tur360">360° tur</a><a href="#gezinti">3D gezinti</a></nav></header>
+<main>
+<section id="proje-basi"><div id="hero"><img src="img/bulvar.jpg" srcset="img/k_bulvar.jpg 960w, img/bulvar.jpg 1920w" sizes="100vw" alt="Pera Meydan, bulvar girişi" fetchpriority="high">
+ <div><h1>Pera Meydan</h1><p>Onikişubat, Kahramanmaraş'ta bir meydanın çevresinde iki ofis bloğu ve dükkanlar.</p>
+ <p class="btns" style="margin-top:20px"><a class="btn p" href="#ofisler">Ofisleri incele</a><button class="btn" data-tv>360° ofis turu</button></p></div></div></section>
+<section id="proje" class="band"><div class="wrap">
+ <div class="two"><div><h2>Meydana açılan ofisler ve dükkanlar</h2>
+  <p class="lead">Kuzey ve Güney Blok, traverten ve bazalt döşeli ortak bir meydanı çevreler. Dükkanlar meydana ve ana yola, ofisler balkonlarıyla meydana ve bahçeye bakar. Batıdaki yolun karşısında Onikişubat Belediyesi bulunur.</p>
+  <dl class="nums"><div><dt>2</dt><dd>ofis bloğu</dd></div><div><dt>74</dt><dd>ofis</dd></div><div><dt>20</dt><dd>dükkan</dd></div></dl></div>
+  <figure><img src="img/meydan.jpg" srcset="img/k_meydan.jpg 960w, img/meydan.jpg 1920w" sizes="(max-width:900px) 92vw, 720px" loading="lazy" alt="Meydan, traverten zemin ve pergola"></figure></div>
+ <ul class="ul"><li><b>Kuzey Blok</b><span>7 kat, 49 ofis, 7 dükkan</span></li><li><b>Güney Blok</b><span>5 kat, 25 ofis, 5 dükkan</span></li><li><b>Batı Meydan</b><span>2 dükkan, zemin ve asma kat</span></li><li><b>Doğu Meydan</b><span>1 dükkan, 2 kat</span></li><li><b>Ana Yol</b><span>5 dükkan, 3 kat ve teras</span></li></ul>
+</div></section>
+<section id="gorunumler" class="band"><div class="wrap"><div class="hd"><h2>Görünümler</h2><div class="tabs" id="gt"><button data-g="out" aria-pressed="true">Dış</button><button data-g="in" aria-pressed="false">İç</button><button data-g="gece" aria-pressed="false">Gece</button></div></div><div id="gal"></div></div></section>
+<section id="ofisler" class="band"><div class="wrap"><h2>Ofisinizi seçin</h2><p class="lead">Blok ve katı seçin, plandaki ofise dokunun.</p>
+ <div class="pick"><div class="tabs" id="pb"></div><div class="tabs" id="pf"></div></div>
+ <div id="plan" tabindex="-1"></div><div id="det" aria-live="polite"></div></div></section>
+<section id="tur360" class="pic"><img src="img/ic_ofis.jpg" srcset="img/k_ic_ofis.jpg 960w, img/ic_ofis.jpg 1920w" sizes="100vw" loading="lazy" alt="Açık ofis"><div class="wrap"><h2>Ofis 17'yi içeriden gezin</h2><p class="lead">Kat holünden balkona sekiz nokta. Sürükleyerek çevirin, okla bir sonraki odaya geçin.</p><p class="btns"><button class="btn p" data-tv>360° turu başlat</button></p></div></section>
+<section id="gezinti" class="pic"><img src="img/kusbakisi.jpg" srcset="img/k_kusbakisi.jpg 960w, img/kusbakisi.jpg 1920w" sizes="100vw" loading="lazy" alt="Kuşbakışı görünüm"><div class="wrap"><h2>Kompleksi 3D gezin</h2><p class="lead">Bloğu, katı ve günün saatini siz seçin. Model ilk açılışta birkaç saniye yüklenir.</p><p class="btns"><button class="btn p" data-d3>3D gezintiyi aç</button></p></div></section>
+</main>
+<footer><div class="wrap"><div><b>Pera Meydan</b>Onikişubat, Kahramanmaraş</div><p>Görseller bilgisayar ortamında hazırlanmıştır ve temsilidir. Plan ve alanlar mimari projeden alınmıştır; değerler yaklaşıktır. Belediye binası tabanı © OpenStreetMap katkıcıları.</p></div></footer>
+</div>
+<div id="lbx" role="dialog" aria-modal="true" aria-label="Görsel"><div class="im"><img id="lim" alt=""></div><div class="br"><p id="lcap"></p><div><button id="lp">Önceki</button><button id="ln">Sonraki</button><button id="lx">Kapat</button></div></div></div>
+<div id="tv" role="dialog" aria-modal="true" aria-label="360° ofis turu"></div>
+<div id="d3">
+<div id="loader"><b>Pera Meydan</b><div class="bar"><i id="lbar"></i></div><span id="ltxt">Sahne hazırlanıyor</span></div>
+<canvas id="c" tabindex="0" aria-label="Pera Meydan 3D sahnesi"></canvas>
+<div id="vignette"></div>
+<div id="photo" aria-hidden="true"><div class="s"><img id="pimg" alt=""></div><div id="phint">Yana kaydırarak gezin</div></div>
+<div id="marks"></div>
+<button id="brand" aria-label="3D gezintiden çık, siteye dön"><b>Pera Meydan</b><span>← Siteye dön</span></button>
+<nav id="crumb" class="fadeable hide" aria-label="Konum"></nav>
+<aside id="blocks" class="panel fadeable" aria-label="Bloklar"><h3>Yapılar</h3><div id="blist"></div></aside>
+<aside id="floors" class="panel fadeable hide" aria-label="Kat seçici"></aside>
+<aside id="card" class="panel fadeable hide" aria-live="polite"></aside>
+<div id="time" class="panel fadeable hide">
+  <div class="row"><b id="tname">Gün batımı</b><span id="tclock">18:40</span></div>
+  <input id="tr" type="range" min="0" max="1000" value="560" aria-label="Gün saati">
+  <div class="ticks"><button data-t="40">Sabah</button><button data-t="300">Öğle</button><button data-t="560">Gün batımı</button><button data-t="930">Gece</button></div>
+</div>
+<section id="tour" class="fadeable hide" aria-live="polite">
+  <div class="room" id="troom"></div>
+  <div class="meta" id="tmeta"></div>
+  <div id="prog"></div>
+  <div class="ctl"><button id="tprev">Önceki</button><button id="tnext">Sonraki</button><button id="texit">Turdan çık</button></div>
+  <div class="hint">Sürükleyerek etrafa bakın</div>
+</section>
+<aside id="views" class="panel fadeable hide" aria-label="Görünüm seçin">
+  <div class="hd"><span class="k">Keşfet</span><span class="live"><i></i>Canlı 3D</span></div>
+  <h3>Görünüm seçin</h3>
+  <div class="vtabs" role="tablist"><button data-tab="out" class="on" role="tab">Dış</button><button data-tab="in" role="tab">İç</button></div>
+  <div id="vlist"></div>
+  <div class="kb">← → tuşlarıyla görünümler arasında gezin</div>
+</aside>
+<div id="vdock"><button id="pbtn" class="fadeable hide">3D</button><button id="vbtn" class="fadeable hide" aria-expanded="false" aria-controls="views">Görünümler</button></div>
+<div id="vcap" class="fadeable hide" aria-live="polite"><div class="k" id="vk"></div><h2 id="vn"></h2><div class="f" id="vf"></div></div>
+<div id="tip" class="hide"></div>
+<div id="fade"></div>
+<div id="legal">Görseller bilgisayar ortamında hazırlanmıştır ve temsilidir. Plan ve alanlar mimari projeden alınmıştır; değerler yaklaşıktır. Belediye binası tabanı © OpenStreetMap katkıcıları.</div>
+
+</div>
+<script>
+{
+const PLAN={"A":{"name":"Kuzey Blok","floors":7,"W":47.1,"walls":"M44.35 14.7L43.8 14.7L43.8 14.5L44.35 14.5ZM0.5 14.7L2.1 14.7L2.1 14.5L0.5 14.5ZM12.1 14.49L10.85 14.49L10.85 14.7L12.1 14.7ZM16.3 14.5L15.85 14.5L15.85 14.7L17.25 14.7L17.25 14.5L16.4 14.5L16.4 14.2L16.3 14.2ZM22.9 14.5L24.2 14.5L24.2 14.7L22.9 14.7ZM14.35 14.5L12.4 14.5L12.4 14.7L14.35 14.7ZM32.3 14.5L32.75 14.5L32.75 14.7L31.8 14.7L31.8 14.5L32.2 14.5L32.2 14.2L32.3 14.2ZM34.25 14.5L36.15 14.5L36.15 14.7L34.25 14.7ZM46.6 14.7L45.15 14.7L45.15 14.5L46.6 14.5ZM46.9 8.45L47.1 8.45L47.1 8.7L46.9 8.7ZM46.9 9.95L47.1 9.95L47.1 10.2L46.9 10.2ZM46.9 12.9L47.1 12.9L47.1 13.15L46.9 13.15ZM46.9 14.45L47.1 14.45L47.1 14.7L46.9 14.7ZM46.9 7.2L46.7 7.2L46.7 8.7L46.9 8.7ZM46.7 12.0L46.9 12.0L46.9 9.5L46.7 9.5ZM46.9 2.65L47.1 2.65L47.1 2.4L46.9 2.4ZM46.9 5.65L47.1 5.65L47.1 5.4L46.9 5.4ZM46.9 6.95L47.1 6.95L47.1 7.2L46.9 7.2ZM17.25 1.65L12.4 1.65L12.4 1.35L17.25 1.35ZM21.85 1.65L24.2 1.65L24.2 1.35L21.85 1.35ZM19.05 1.65L19.35 1.65L19.35 1.35L19.05 1.35ZM0.2 7.2L0.4 7.2L0.4 7.65L0.2 7.65ZM0.2 2.4L0.0 2.4L0.0 2.65L0.2 2.65ZM0.2 5.4L0.0 5.4L0.0 5.65L0.2 5.65ZM0.2 6.9L0.0 6.9L0.0 7.15L0.2 7.15ZM0.2 14.45L0.0 14.45L0.0 14.7L0.2 14.7ZM0.2 12.95L0.0 12.95L0.0 13.2L0.2 13.2ZM0.2 9.95L0.0 9.95L0.0 10.2L0.2 10.2ZM0.2 8.45L0.0 8.45L0.0 8.7L0.2 8.7ZM37.1 14.5L36.45 14.5L36.45 14.7L37.1 14.7ZM46.7 5.4L46.9 5.4L46.9 5.2L46.7 5.2ZM46.7 2.7L46.9 2.7L46.9 2.9L46.7 2.9ZM0.2 5.4L0.4 5.4L0.4 5.2L0.2 5.2ZM0.4 2.9L0.2 2.9L0.2 2.7L0.4 2.7ZM25.7 14.5L24.5 14.5L24.5 14.7L25.7 14.7ZM30.0 14.7L29.45 14.7L29.45 14.5L30.0 14.5ZM40.0 14.5L40.5 14.5L40.5 14.7L39.5 14.7L39.5 14.5L39.9 14.5L39.9 10.35L40.0 10.35ZM12.0 7.0L12.1 7.0L12.1 7.2L12.0 7.2ZM6.4 14.7L6.15 14.7L6.15 15.6L6.4 15.6ZM1.95 14.7L1.7 14.7L1.7 15.6L1.95 15.6ZM24.45 14.7L24.2 14.7L24.2 15.6L24.45 15.6ZM45.15 14.7L45.4 14.7L45.4 15.6L45.15 15.6ZM36.15 14.7L36.4 14.7L36.4 15.6L36.15 15.6ZM31.65 14.7L31.9 14.7L31.9 15.6L31.65 15.6ZM10.54 9.04L10.76 9.04L10.76 8.84L10.54 8.84ZM10.54 9.26L20.66 9.26L20.66 9.04L10.54 9.04ZM16.3 9.84L16.4 9.84L16.4 9.26L16.3 9.26ZM10.54 10.46L10.66 10.46L10.66 9.26L10.54 9.26ZM12.2 10.5L12.42 10.5L12.42 9.26L12.2 9.26ZM11.6 10.62L12.42 10.62L12.42 10.5L11.6 10.5ZM9.44 10.62L9.48 10.62L9.48 10.5L9.44 10.5ZM10.58 10.62L10.76 10.62L10.76 10.5L10.58 10.5ZM19.6 10.8L19.72 10.8L19.72 9.26L19.6 9.26ZM19.6 10.92L20.16 10.92L20.16 10.8L19.6 10.8ZM12.2 12.92L12.42 12.92L12.42 10.62L12.2 10.62ZM6.7 14.5L6.6 14.5L6.6 14.7L6.7 14.7ZM19.05 14.7L19.25 14.7L19.25 14.5L19.05 14.5ZM3.9 0.9L3.6 0.9L3.6 1.1L3.7 1.1L3.7 4.25L3.55 4.25L3.55 4.35L3.95 4.35L3.95 4.25L3.8 4.25L3.8 1.1L3.9 1.1ZM7.05 1.2L7.05 4.35L4.9 4.35L4.9 4.25L6.95 4.25L6.95 1.2ZM16.9 14.7L16.65 14.7L16.65 15.6L16.9 15.6ZM12.4 14.7L12.15 14.7L12.15 15.6L12.4 15.6ZM37.84 9.04L38.06 9.04L38.06 8.34L37.84 8.34ZM27.94 9.14L38.06 9.14L38.06 9.04L27.94 9.04ZM27.94 9.26L40.02 9.26L40.02 9.14L27.94 9.14ZM39.9 9.42L40.02 9.42L40.02 9.26L39.9 9.26ZM32.2 9.84L32.3 9.84L32.3 9.26L32.2 9.26ZM28.9 10.8L29.02 10.8L29.02 9.26L28.9 9.26ZM28.44 10.92L29.02 10.92L29.02 10.8L28.44 10.8ZM36.2 12.92L36.42 12.92L36.42 9.26L36.2 9.26ZM36.45 7.2L36.65 7.2L36.65 7.0L36.45 7.0ZM46.7 12.8L46.9 12.8L46.9 12.9L46.7 12.9ZM21.4 3.2L21.25 3.2L21.25 4.7L21.4 4.7ZM21.4 1.65L21.25 1.65L21.25 2.1L21.4 2.1ZM21.25 5.8L21.25 6.25L21.4 6.25L21.4 5.8ZM21.4 3.2L21.25 3.2L21.25 4.7L21.4 4.7ZM17.55 3.07L17.65 3.07L17.65 1.65L17.55 1.65ZM20.85 1.65L21.15 1.65L21.15 1.35L20.85 1.35ZM18.85 1.65L19.05 1.65L19.05 3.07L18.85 3.07ZM17.55 4.03L17.65 4.03L17.65 4.13L17.55 4.13ZM18.85 4.03L19.05 4.03L19.05 4.13L18.85 4.13ZM24.45 4.65L26.65 4.65L26.65 4.25L26.75 4.25L26.75 4.75L24.45 4.75L24.45 5.4L24.25 5.4L24.25 2.7L24.45 2.7ZM41.4 5.55L42.75 5.55L42.75 5.65L42.05 5.65L42.05 6.5L41.95 6.5L41.95 5.65L41.4 5.65ZM37.85 7.2L37.65 7.2L37.65 7.0L39.9 7.0L39.9 5.55L40.55 5.55L40.55 5.65L40.0 5.65L40.0 7.0L41.8 7.0L41.8 7.2L38.05 7.2L38.05 7.35L37.85 7.35ZM42.0 1.2L42.0 4.25L41.85 4.25L41.85 4.35L42.25 4.35L42.25 4.25L42.1 4.25L42.1 1.2ZM4.15 9.25L4.55 9.25L4.55 9.0L4.45 9.0L4.45 9.15L0.4 9.15L0.4 8.45L0.2 8.45L0.2 10.4L0.4 10.4L0.4 9.25L4.05 9.25L4.05 9.4L4.15 9.4ZM0.4 12.8L0.2 12.8L0.2 12.9L0.4 12.9ZM29.05 5.55L29.05 5.65L28.7 5.65L28.7 7.0L29.95 7.0L29.95 7.2L25.6 7.2L25.6 7.0L28.6 7.0L28.6 5.55ZM32.7 0.9L33.2 0.9L33.2 1.1L32.9 1.1L32.9 4.25L33.05 4.25L33.05 4.35L32.65 4.35L32.65 4.25L32.8 4.25L32.8 1.1L32.7 1.1ZM29.55 1.2L29.55 4.35L31.7 4.35L31.7 4.25L29.65 4.25L29.65 1.2ZM24.6 7.0L24.5 7.0L24.5 7.2L24.6 7.2ZM43.33 14.4L43.42 14.4L43.42 10.45L43.33 10.45ZM8.3 14.5L8.42 14.5L8.42 10.62L8.3 10.62ZM8.18 14.72L9.36 14.72L9.36 14.5L8.18 14.5ZM7.64 5.66L8.14 5.66L8.14 5.54L7.64 5.54ZM6.64 7.22L11.02 7.22L11.02 7.02L6.64 7.02ZM10.54 7.86L10.76 7.86L10.76 7.22L10.54 7.22ZM7.44 9.14L7.56 9.14L7.56 7.22L7.44 7.22ZM5.74 9.14L5.86 9.14L5.86 9.0L5.74 9.0ZM5.74 9.26L7.56 9.26L7.56 9.14L5.74 9.14ZM31.05 7.0L31.05 5.65L31.75 5.65L31.75 5.55L29.9 5.55L29.9 5.65L30.35 5.65L30.35 6.5L30.45 6.5L30.45 5.65L30.95 5.65L30.95 6.5L30.65 6.5L30.65 6.6L30.95 6.6L30.95 7.0L30.65 7.0L30.65 7.2L36.15 7.2L36.15 7.0L33.4 7.0L33.4 5.65L34.25 5.65L34.25 5.4L34.15 5.4L34.15 5.55L32.6 5.55L32.6 5.65L33.3 5.65L33.3 7.0ZM12.3 4.03L12.1 4.03L12.1 2.7L12.3 2.7ZM12.7 4.42L17.25 4.42L17.25 4.13L12.7 4.13ZM12.1 5.4L12.3 5.4L12.3 4.42L12.1 4.42L12.1 4.65L9.95 4.65L9.95 4.25L9.85 4.25L9.85 4.75L12.1 4.75ZM44.3 5.54L44.42 5.54L44.42 5.4L44.3 5.4ZM43.6 5.66L44.42 5.66L44.42 5.54L43.6 5.54ZM44.3 7.0L44.42 7.0L44.42 5.66L44.3 5.66ZM42.5 7.2L46.62 7.2L46.62 7.0L42.5 7.0ZM43.7 7.8L44.62 7.8L44.62 7.22L43.7 7.22ZM44.1 9.14L44.22 9.14L44.22 7.8L44.1 7.8ZM43.64 9.26L44.76 9.26L44.76 9.14L43.64 9.14ZM44.64 9.42L44.76 9.42L44.76 9.26L44.64 9.26ZM24.8 9.75L24.8 9.25L23.8 9.25L23.8 9.75ZM23.7 9.25L23.7 9.85L24.2 9.85L24.2 10.8L21.9 10.8L21.9 10.7L21.8 10.7L21.8 11.05L21.9 11.05L21.9 10.9L24.2 10.9L24.2 12.9L24.4 12.9L24.4 10.9L26.7 10.9L26.7 11.05L26.8 11.05L26.8 10.7L26.7 10.7L26.7 10.8L24.4 10.8L24.4 9.85L24.9 9.85L24.9 9.25L26.7 9.25L26.7 9.85L26.8 9.85L26.8 9.25L26.95 9.25L26.95 9.05L21.65 9.05L21.65 9.25L21.8 9.25L21.8 9.85L21.9 9.85L21.9 9.25ZM5.95 6.5L5.65 6.5L5.65 5.65L6.15 5.65L6.15 6.5L6.25 6.5L6.25 5.65L6.8 5.65L6.8 5.55L4.85 5.55L4.85 5.65L5.55 5.65L5.55 7.0L3.3 7.0L3.3 5.65L4.0 5.65L4.0 5.55L2.45 5.55L2.45 5.4L2.35 5.4L2.35 5.65L3.2 5.65L3.2 7.0L0.5 7.0L0.5 7.2L4.45 7.2L4.45 7.2L4.45 8.05L4.55 8.05L4.55 7.2L5.75 7.2L5.75 8.15L5.85 8.15L5.85 7.2L5.95 7.2L5.95 7.0L5.65 7.0L5.65 6.6L5.95 6.6ZM44.1 7.2L44.1 7.7L43.8 7.7L43.8 7.2ZM44.2 7.7L44.2 7.2L44.5 7.2L44.5 7.7ZM21.64 6.5L24.22 6.5L24.22 6.24L21.64 6.24ZM23.34 7.1L23.46 7.1L23.46 7.06L23.34 7.06ZM21.64 7.22L24.22 7.22L24.22 7.1L21.64 7.1ZM4.04 10.5L4.16 10.5L4.16 10.34L4.04 10.34ZM4.04 10.62L4.58 10.62L4.58 10.5L4.04 10.5ZM4.44 14.5L4.56 14.5L4.56 10.62L4.44 10.62ZM3.58 14.72L4.82 14.72L4.82 14.5L3.58 14.5ZM18.84 6.52L19.06 6.52L19.06 6.4L18.84 6.4ZM18.94 6.92L19.06 6.92L19.06 6.52L18.94 6.52ZM18.04 6.92L18.16 6.92L18.16 6.88L18.04 6.88ZM36.2 4.24L36.42 4.24L36.42 1.08L36.2 1.08ZM34.0 4.36L36.42 4.36L36.42 4.24L34.0 4.24ZM34.14 4.46L34.26 4.46L34.26 4.36L34.14 4.36ZM38.6 4.64L38.72 4.64L38.72 4.24L38.6 4.24ZM36.2 4.64L36.42 4.64L36.42 4.36L36.2 4.36ZM36.2 4.76L38.72 4.76L38.72 4.64L36.2 4.64ZM36.2 5.38L36.42 5.38L36.42 4.76L36.2 4.76ZM0.2 4.24L0.42 4.24L0.42 3.68L0.2 3.68ZM0.2 4.36L2.62 4.36L2.62 4.24L0.2 4.24ZM2.34 4.46L2.46 4.46L2.46 4.36L2.34 4.36ZM21.8 14.48L21.92 14.48L21.92 11.98L21.8 11.98ZM44.64 10.44L44.76 10.44L44.76 10.34L44.64 10.34ZM44.5 10.56L46.68 10.56L46.68 10.44L44.5 10.44ZM46.7 4.24L46.92 4.24L46.92 3.68L46.7 3.68ZM43.18 4.36L46.92 4.36L46.92 4.24L43.18 4.24ZM44.3 4.46L44.42 4.46L44.42 4.36L44.3 4.36ZM26.7 14.48L26.82 14.48L26.82 11.98L26.7 11.98ZM17.56 6.9L17.66 6.9L17.66 5.44L17.56 5.44ZM18.86 6.9L19.06 6.9L19.06 5.44L18.86 5.44ZM8.0 7.0L8.1 7.0L8.1 5.64L8.0 5.64ZM12.4 7.2L17.3 7.2L17.3 6.9L12.4 6.9ZM42.56 9.25L42.7 9.25L42.7 7.15L42.56 7.15ZM8.32 10.7L8.42 10.7L8.42 10.51L8.32 10.51ZM16.3 14.55L16.42 14.55L16.42 13.88L16.3 13.88ZM32.2 14.55L32.32 14.55L32.32 13.88L32.2 13.88ZM29.95 6.5L30.65 6.5L30.65 7.2L29.95 7.2ZM24.2 12.9L24.5 12.9L24.5 14.7L24.2 14.7ZM41.8 6.5L42.5 6.5L42.5 7.2L41.8 7.2ZM35.4 0.9L35.4 1.2L37.2 1.2L37.2 0.9ZM41.4 0.9L41.4 1.2L43.2 1.2L43.2 0.9ZM46.6 5.4L46.9 5.4L46.9 7.2L46.6 7.2ZM46.6 14.7L46.9 14.7L46.9 12.9L46.6 12.9ZM46.6 2.7L46.9 2.7L46.9 0.9L46.6 0.9ZM5.95 6.5L6.65 6.5L6.65 7.2L5.95 7.2ZM0.2 5.4L0.5 5.4L0.5 7.2L0.2 7.2ZM0.2 14.7L0.5 14.7L0.5 12.9L0.2 12.9ZM0.2 2.7L0.5 2.7L0.5 0.9L0.2 0.9ZM5.55 0.9L5.55 1.2L7.35 1.2L7.35 0.9ZM4.8 14.7L6.6 14.7L6.6 14.4L4.8 14.4ZM12.1 5.4L12.4 5.4L12.4 7.2L12.1 7.2ZM12.1 2.7L12.4 2.7L12.4 0.9L12.1 0.9ZM17.25 14.7L19.05 14.7L19.05 14.4L17.25 14.4ZM30.0 14.7L31.8 14.7L31.8 14.4L30.0 14.4ZM36.45 12.9L36.15 12.9L36.15 14.7L36.45 14.7ZM42.0 14.7L43.8 14.7L43.8 14.4L42.0 14.4ZM17.25 6.9L19.05 6.9L19.05 7.2L17.25 7.2ZM17.25 1.35L19.05 1.35L19.05 1.65L17.25 1.65ZM21.15 6.25L21.65 6.25L21.65 7.2L21.15 7.2ZM21.15 1.35L21.85 1.35L21.85 1.65L21.15 1.65ZM24.2 0.9L24.5 0.9L24.5 2.7L24.2 2.7ZM24.2 5.4L24.5 5.4L24.5 7.2L24.2 7.2ZM17.25 4.13L19.05 4.13L19.05 4.42L17.25 4.42ZM12.1 14.7L12.4 14.7L12.4 12.9L12.1 12.9ZM31.05 0.9L31.05 1.2L29.25 1.2L29.25 0.9ZM36.45 5.4L36.15 5.4L36.15 7.2L36.45 7.2ZM12.1 4.42L12.7 4.42L12.7 4.03L12.1 4.03ZM46.6 0.9L45.15 0.9L45.15 1.1L46.6 1.1ZM10.65 0.9L12.1 0.9L12.1 1.1L10.65 1.1ZM7.35 0.9L8.25 0.9L8.25 1.1L7.35 1.1ZM2.1 0.9L0.5 0.9L0.5 1.1L2.1 1.1ZM34.7 1.1L35.4 1.1L35.4 0.9L34.7 0.9ZM29.25 0.9L28.35 0.9L28.35 1.1L29.25 1.1ZM41.4 0.9L40.6 0.9L40.6 1.1L41.4 1.1ZM37.2 1.1L38.2 1.1L38.2 0.9L37.2 0.9ZM24.5 1.1L25.95 1.1L25.95 0.9L24.5 0.9Z","units":[{"id":"1","p":1,"net":75.5,"br":106,"rects":[[8.0,8.46,12.2,11.0],[2.3,9.8,8.5,11.4],[3.2,8.5,5.8,10.1],[6.5,8.45,8.2,10.1],[0,8.5,2.6,11.4],[0,11.1,3.9,14.1],[3.7,11.1,7.2,14.1],[6.9,11.1,12.3,14.1],[8.0,10.6,12.2,11.5],[5.4,8.5,6.9,10.1],[2.2,8.5,3.6,10.1]],"balc":[[1.95,14.75,12.15,15.55]],"c":[9.6,12.8]},{"id":"2","p":2,"net":90,"br":122,"rects":[[0,6.2,4.7,8.5],[5.7,6.2,7.7,8.45],[4.4,6.3,6.0,8.5],[4.0,4.9,10.8,6.5],[10.5,4.9,12.35,6.42],[7.4,6.1,10.68,8.45],[0,0.8,4.3,6.5],[4.4,0.8,8.5,5.1],[8.3,0.8,12.3,5.1],[3.9,0.8,4.8,5.1]],"balc":[[1.95,0.05,11.65,0.85]],"c":[2.35,3.75]},{"id":"3","p":3,"net":71,"br":96,"rects":[[21.8,0.8,24.4,4.9],[21.8,4.6,23.9,6.42],[12.3,0.8,16.5,6.42],[16.3,0.8,22.0,4.9],[19.6,4.6,22.0,6.42],[16.1,4.6,20.0,6.42]],"balc":[[12.15,0.05,22.95,0.85]],"c":[14.4,3.75]},{"id":"4","p":4,"net":71,"br":96,"rects":[[24.8,4.6,26.9,6.42],[24.4,0.8,26.9,4.9],[26.7,0.8,32.4,4.9],[32.2,0.8,36.35,6.42],[26.7,4.6,29.1,6.42],[28.7,4.6,32.6,6.42]],"balc":[[23.45,0.05,34.75,0.85]],"c":[34.3,3.75]},{"id":"7","p":5,"net":75.5,"br":106,"rects":[[37.97,6.2,42.8,8.45],[39.9,4.9,44.9,6.5],[44.6,4.9,47.1,8.5],[42.6,6.2,44.3,8.0],[36.35,0.8,40.1,6.42],[39.9,0.8,43.6,5.2],[43.3,0.8,47.1,5.2],[43.9,6.2,45.0,8.0]],"balc":[[35.25,0.05,45.15,0.85]],"c":[38.2,3.75]},{"id":"6","p":6,"net":71,"br":96,"rects":[[36.35,8.5,40.1,11.0],[39.9,8.45,42.0,10.1],[42.4,8.4,44.5,10.1],[44.3,8.5,47.1,11.4],[39.8,9.8,44.5,11.4],[36.35,11.1,42.2,14.1],[42.0,11.1,47.1,14.1],[36.35,10.6,40.1,11.5],[41.6,8.45,42.8,10.1]],"balc":[[36.55,14.75,45.15,15.55]],"c":[39.25,12.8]},{"id":"5","p":7,"net":75.5,"br":106,"rects":[[24.4,8.5,28.8,11.0],[28.6,8.5,30.2,10.1],[30.9,8.5,33.5,10.1],[34.1,8.5,36.35,11.4],[28.5,9.8,34.4,11.4],[32.8,11.1,36.35,14.1],[29.5,11.1,33.0,14.1],[24.4,11.1,29.8,14.1],[24.4,10.6,28.8,11.5],[29.8,8.5,31.3,10.1],[33.1,8.5,34.5,10.1]],"balc":[[24.45,14.75,36.05,15.55]],"c":[27.1,12.8]}],"win":[[2.1,1.0,3.6,1.0],[6.7,1.0,8.2,1.0],[9.35,1.0,10.85,1.0],[14.35,1.0,15.85,1.0],[19.25,1.0,20.75,1.0],[22.1,1.0,22.9,1.0],[25.7,1.0,26.5,1.0],[27.95,1.0,29.45,1.0],[32.75,1.0,34.25,1.0],[37.1,1.0,39.5,1.0],[40.5,1.0,42.0,1.0],[44.35,1.0,45.15,1.0],[2.1,13.9,3.6,13.9],[3.9,13.9,5.4,13.9],[8.25,13.9,10.65,13.9],[25.95,13.9,28.35,13.9],[31.2,13.9,32.7,13.9],[33.2,13.9,34.7,13.9],[38.2,13.9,40.6,13.9],[43.65,13.9,45.15,13.9]]},"B":{"name":"Güney Blok","floors":5,"W":36.6,"walls":"M16.3 1.1L15.85 1.1L15.85 0.9L17.25 0.9L17.25 1.1L16.4 1.1L16.4 1.4L16.3 1.4ZM17.25 13.95L12.4 13.95L12.4 14.25L17.25 14.25ZM11.9 1.11L10.85 1.11L10.85 0.9L11.9 0.9ZM21.85 13.95L24.2 13.95L24.2 14.25L21.85 14.25ZM36.4 13.2L36.6 13.2L36.6 12.95L36.4 12.95ZM36.4 10.2L36.6 10.2L36.6 9.95L36.4 9.95ZM36.4 8.7L36.6 8.7L36.6 8.45L36.4 8.45ZM36.4 1.15L36.6 1.15L36.6 0.9L36.4 0.9ZM36.4 8.4L36.2 8.4L36.2 7.95L36.4 7.95ZM14.35 1.1L12.6 1.1L12.6 0.9L14.35 0.9ZM2.1 1.1L0.5 1.1L0.5 0.9L2.1 0.9ZM36.4 2.65L36.6 2.65L36.6 2.4L36.4 2.4ZM36.4 5.65L36.6 5.65L36.6 5.4L36.4 5.4ZM36.4 7.15L36.6 7.15L36.6 6.9L36.4 6.9ZM0.2 13.2L0.0 13.2L0.0 12.95L0.2 12.95ZM0.2 10.2L0.0 10.2L0.0 9.95L0.2 9.95ZM0.2 8.68L0.0 8.68L0.0 8.43L0.2 8.43ZM0.2 1.15L0.0 1.15L0.0 0.9L0.2 0.9ZM0.2 8.4L0.4 8.4L0.4 7.95L0.2 7.95ZM0.2 2.65L0.0 2.65L0.0 2.4L0.2 2.4ZM0.2 5.65L0.0 5.65L0.0 5.4L0.2 5.4ZM0.2 7.15L0.0 7.15L0.0 6.9L0.2 6.9ZM19.05 13.95L19.35 13.95L19.35 14.25L19.05 14.25ZM24.7 1.11L25.75 1.11L25.75 0.9L24.7 0.9ZM34.5 1.1L36.1 1.1L36.1 0.9L34.5 0.9ZM22.9 1.1L24.0 1.1L24.0 0.9L22.9 0.9ZM19.05 0.9L19.25 0.9L19.25 1.1L19.05 1.1ZM19.6 4.82L20.16 4.82L20.16 4.7L19.6 4.7ZM12.2 5.0L12.42 5.0L12.42 1.6L12.2 1.6ZM10.58 5.12L10.76 5.12L10.76 5.0L10.58 5.0ZM11.6 5.12L12.42 5.12L12.42 5.0L11.6 5.0ZM19.6 6.34L19.72 6.34L19.72 4.82L19.6 4.82ZM12.2 6.34L12.42 6.34L12.42 5.12L12.2 5.12ZM10.54 6.34L10.66 6.34L10.66 5.12L10.54 5.12ZM16.3 6.34L16.4 6.34L16.4 5.76L16.3 5.76ZM10.54 6.56L20.66 6.56L20.66 6.34L10.54 6.34ZM10.54 6.76L10.76 6.76L10.76 6.56L10.54 6.56ZM21.4 12.4L21.25 12.4L21.25 10.9L21.4 10.9ZM21.4 13.95L21.25 13.95L21.25 13.5L21.4 13.5ZM21.25 9.8L21.25 9.35L21.4 9.35L21.4 9.8ZM21.4 12.4L21.25 12.4L21.25 10.9L21.4 10.9ZM17.55 12.52L17.65 12.52L17.65 13.95L17.55 13.95ZM20.85 13.95L21.15 13.95L21.15 14.25L20.85 14.25ZM5.74 6.46L7.56 6.46L7.56 6.34L5.74 6.34ZM5.74 6.62L5.86 6.62L5.86 6.46L5.74 6.46ZM7.44 8.4L7.56 8.4L7.56 6.46L7.44 6.46ZM10.54 8.4L10.76 8.4L10.76 7.74L10.54 7.74ZM6.64 8.6L10.96 8.6L10.96 8.4L6.64 8.4ZM7.64 10.06L8.14 10.06L8.14 9.94L7.64 9.94ZM11.95 8.6L12.1 8.6L12.1 8.4L11.95 8.4ZM7.05 14.4L7.05 11.25L4.9 11.25L4.9 11.35L6.95 11.35L6.95 14.4ZM32.7 14.7L33.0 14.7L33.0 14.5L32.9 14.5L32.9 11.35L33.05 11.35L33.05 11.25L32.65 11.25L32.65 11.35L32.8 11.35L32.8 14.5L32.7 14.5ZM24.65 8.6L24.5 8.6L24.5 8.4L24.65 8.4ZM29.65 14.4L29.65 11.35L31.7 11.35L31.7 11.25L29.55 11.25L29.55 14.4ZM32.5 6.2L32.5 6.35L32.05 6.35L32.05 6.6L32.15 6.6L32.15 6.45L36.2 6.45L36.2 7.15L36.4 7.15L36.4 5.2L36.2 5.2L36.2 6.35L32.6 6.35L32.6 6.2ZM24.4 10.85L26.75 10.85L26.75 11.35L26.65 11.35L26.65 10.95L24.4 10.95L24.4 12.9L24.2 12.9L24.2 10.2L24.4 10.2ZM18.85 13.95L19.05 13.95L19.05 12.52L18.85 12.52ZM36.4 10.2L36.2 10.2L36.2 10.35L36.4 10.35ZM3.9 14.7L3.6 14.7L3.6 14.5L3.7 14.5L3.7 11.35L3.55 11.35L3.55 11.25L3.95 11.25L3.95 11.35L3.8 11.35L3.8 14.5L3.9 14.5ZM36.2 12.8L36.4 12.8L36.4 12.9L36.2 12.9ZM17.55 11.57L17.65 11.57L17.65 11.48L17.55 11.48ZM18.85 11.57L19.05 11.57L19.05 11.48L18.85 11.48ZM36.2 2.8L36.4 2.8L36.4 2.7L36.2 2.7ZM4.1 6.35L4.55 6.35L4.55 6.6L4.45 6.6L4.45 6.45L0.4 6.45L0.4 7.15L0.2 7.15L0.2 5.2L0.4 5.2L0.4 6.35L4.0 6.35L4.0 6.2L4.1 6.2ZM0.2 10.2L0.4 10.2L0.4 10.35L0.2 10.35ZM0.4 12.8L0.2 12.8L0.2 12.9L0.4 12.9ZM0.4 2.8L0.2 2.8L0.2 2.7L0.4 2.7ZM6.7 1.1L6.6 1.1L6.6 0.9L6.7 0.9ZM29.9 1.1L30.0 1.1L30.0 0.9L29.9 0.9ZM24.2 4.7L24.42 4.7L24.42 1.6L24.2 1.6ZM21.8 4.7L21.92 4.7L21.92 4.54L21.8 4.54ZM21.8 4.82L24.42 4.82L24.42 4.7L21.8 4.7ZM21.8 4.96L21.92 4.96L21.92 4.82L21.8 4.82ZM24.2 5.0L24.42 5.0L24.42 4.82L24.2 4.82ZM24.2 5.12L25.02 5.12L25.02 5.0L24.2 5.0ZM25.84 5.12L26.06 5.12L26.06 5.0L25.84 5.0ZM24.2 5.74L24.42 5.74L24.42 5.12L24.2 5.12ZM25.94 6.34L26.06 6.34L26.06 5.12L25.94 5.12ZM23.7 6.34L24.42 6.34L24.42 5.74L23.7 5.74ZM21.8 6.34L21.92 6.34L21.92 5.8L21.8 5.8ZM21.64 6.56L26.06 6.56L26.06 6.34L21.64 6.34ZM25.84 6.76L26.06 6.76L26.06 6.56L25.84 6.56ZM3.58 1.12L4.82 1.12L4.82 0.9L3.58 0.9ZM4.44 5.0L4.56 5.0L4.56 1.12L4.44 1.12ZM4.0 5.12L4.58 5.12L4.58 5.0L4.0 5.0ZM4.0 5.26L4.1 5.26L4.1 5.12L4.0 5.12ZM29.04 6.46L30.86 6.46L30.86 6.34L29.04 6.34ZM30.74 6.62L30.86 6.62L30.86 6.46L30.74 6.46ZM29.04 8.4L29.16 8.4L29.16 6.46L29.04 6.46ZM25.84 8.4L26.06 8.4L26.06 7.74L25.84 7.74ZM25.64 8.6L29.96 8.6L29.96 8.4L25.64 8.4ZM28.48 10.06L28.96 10.06L28.96 9.94L28.48 9.94ZM27.24 1.12L28.42 1.12L28.42 0.9L27.24 0.9ZM28.2 4.98L28.32 4.98L28.32 1.12L28.2 1.12ZM12.1 12.9L12.4 12.9L12.4 11.57L12.1 11.57ZM12.4 11.18L12.4 10.2L12.1 10.2L12.1 10.85L9.85 10.85L9.85 11.35L9.95 11.35L9.95 10.95L12.1 10.95L12.1 11.18ZM17.25 11.48L12.7 11.48L12.7 11.27L17.25 11.27ZM24.2 6.35L24.2 5.85L23.8 5.85L23.8 6.35ZM21.64 8.52L24.22 8.52L24.22 8.4L21.64 8.4ZM21.64 9.36L24.22 9.36L24.22 9.12L21.64 9.12ZM30.65 9.1L30.95 9.1L30.95 9.95L30.45 9.95L30.45 9.1L30.35 9.1L30.35 9.95L29.8 9.95L29.8 10.05L31.75 10.05L31.75 9.95L31.05 9.95L31.05 8.6L33.3 8.6L33.3 9.95L32.6 9.95L32.6 10.05L34.15 10.05L34.15 10.2L34.25 10.2L34.25 9.95L33.4 9.95L33.4 8.6L36.1 8.6L36.1 8.4L32.15 8.4L32.15 8.4L32.15 7.55L32.05 7.55L32.05 8.4L30.85 8.4L30.85 7.45L30.75 7.45L30.75 8.4L30.65 8.4L30.65 8.6L30.95 8.6L30.95 9.0L30.65 9.0ZM8.18 1.12L9.36 1.12L9.36 0.9L8.18 0.9ZM8.3 4.98L8.42 4.98L8.42 1.12L8.3 1.12ZM31.78 1.12L33.02 1.12L33.02 0.9L31.78 0.9ZM32.04 4.98L32.16 4.98L32.16 1.12L32.04 1.12ZM32.08 5.12L32.62 5.12L32.62 5.0L32.08 5.0ZM32.5 5.26L32.62 5.26L32.62 5.12L32.5 5.12ZM18.94 9.1L19.06 9.1L19.06 8.7L18.94 8.7ZM18.84 9.22L19.06 9.22L19.06 9.1L18.84 9.1ZM34.14 11.24L34.26 11.24L34.26 11.14L34.14 11.14ZM36.18 11.24L36.4 11.24L36.4 11.14L36.18 11.14ZM33.98 11.36L36.4 11.36L36.4 11.24L33.98 11.24ZM36.18 12.02L36.4 12.02L36.4 11.36L36.18 11.36ZM0.18 11.24L0.4 11.24L0.4 11.14L0.18 11.14ZM2.34 11.24L2.46 11.24L2.46 11.14L2.34 11.14ZM0.18 11.36L2.6 11.36L2.6 11.24L0.18 11.24ZM0.18 12.02L0.4 12.02L0.4 11.36L0.18 11.36ZM21.78 3.72L21.9 3.72L21.9 1.12L21.78 1.12ZM5.74 8.4L5.86 8.4L5.86 7.44L5.74 7.44ZM4.44 8.4L4.56 8.4L4.56 7.54L4.44 7.54ZM0.5 8.62L5.96 8.62L5.96 8.4L0.5 8.4ZM5.54 9.0L5.66 9.0L5.66 8.62L5.54 8.62ZM5.54 9.12L5.96 9.12L5.96 9.0L5.54 9.0ZM6.14 9.52L6.26 9.52L6.26 9.1L6.14 9.1ZM3.2 9.94L3.32 9.94L3.32 8.62L3.2 8.62ZM5.54 9.94L5.66 9.94L5.66 9.12L5.54 9.12ZM6.16 9.94L6.26 9.94L6.26 9.52L6.16 9.52ZM2.34 10.06L4.02 10.06L4.02 9.94L2.34 9.94ZM4.84 10.06L6.82 10.06L6.82 9.96L4.84 9.96ZM2.34 10.22L2.46 10.22L2.46 10.06L2.34 10.06ZM17.56 10.14L17.66 10.14L17.66 8.7L17.56 8.7ZM18.86 10.14L19.06 10.14L19.06 8.7L18.86 8.7ZM8.0 9.94L8.1 9.94L8.1 8.6L8.0 8.6ZM28.5 9.94L28.6 9.94L28.6 8.6L28.5 8.6ZM12.4 8.7L17.3 8.7L17.3 8.4L12.4 8.4ZM8.32 5.1L8.42 5.1L8.42 4.9L8.32 4.9ZM28.22 5.1L28.32 5.1L28.32 4.9L28.22 4.9ZM16.3 1.72L16.42 1.72L16.42 1.05L16.3 1.05ZM24.0 1.6L24.7 1.6L24.7 0.9L24.0 0.9ZM12.1 10.2L12.4 10.2L12.4 8.4L12.1 8.4ZM17.25 8.7L19.05 8.7L19.05 8.4L17.25 8.4ZM17.25 14.25L19.05 14.25L19.05 13.95L17.25 13.95ZM5.95 9.1L6.65 9.1L6.65 8.4L5.95 8.4ZM12.1 12.9L12.4 12.9L12.4 14.7L12.1 14.7ZM11.9 1.6L12.6 1.6L12.6 0.9L11.9 0.9ZM0.2 10.2L0.5 10.2L0.5 8.4L0.2 8.4ZM0.2 0.9L0.5 0.9L0.5 2.7L0.2 2.7ZM0.2 12.9L0.5 12.9L0.5 14.7L0.2 14.7ZM5.55 14.7L5.55 14.4L7.35 14.4L7.35 14.7ZM30.65 9.1L29.95 9.1L29.95 8.4L30.65 8.4ZM36.4 10.2L36.1 10.2L36.1 8.4L36.4 8.4ZM36.4 0.9L36.1 0.9L36.1 2.7L36.4 2.7ZM36.4 12.9L36.1 12.9L36.1 14.7L36.4 14.7ZM31.05 14.7L31.05 14.4L29.25 14.4L29.25 14.7ZM21.15 9.35L21.65 9.35L21.65 8.4L21.15 8.4ZM21.15 14.25L21.85 14.25L21.85 13.95L21.15 13.95ZM24.2 14.7L24.5 14.7L24.5 12.9L24.2 12.9ZM24.2 10.2L24.5 10.2L24.5 8.4L24.2 8.4ZM30.0 1.2L31.8 1.2L31.8 0.9L30.0 0.9ZM17.25 11.48L19.05 11.48L19.05 11.18L17.25 11.18ZM6.6 1.2L4.8 1.2L4.8 0.9L6.6 0.9ZM17.25 1.2L19.05 1.2L19.05 0.9L17.25 0.9ZM12.1 11.57L12.7 11.57L12.7 11.18L12.1 11.18ZM34.5 14.7L36.1 14.7L36.1 14.5L34.5 14.5ZM10.65 14.7L12.1 14.7L12.1 14.5L10.65 14.5ZM7.35 14.7L8.25 14.7L8.25 14.5L7.35 14.5ZM2.1 14.7L0.5 14.7L0.5 14.5L2.1 14.5ZM25.95 14.7L24.5 14.7L24.5 14.5L25.95 14.5ZM29.25 14.7L28.35 14.7L28.35 14.5L29.25 14.5Z","units":[{"id":"5","p":1,"net":75.5,"br":106,"rects":[[8.0,4.5,12.3,7.04],[3.2,5.4,5.8,7.05],[6.5,5.4,8.2,7.05],[0,4.1,2.6,7.05],[0,1.2,3.9,4.4],[3.6,1.2,7.2,4.4],[6.9,1.2,12.3,4.4],[2.3,4.1,8.3,5.7],[5.4,5.4,6.9,7.05],[2.2,5.4,3.6,7.05],[8.0,4.0,12.3,4.9]],"balc":[[1.95,0.05,12.15,0.85]],"c":[9.6,2.7]},{"id":"1","p":2,"net":90,"br":122,"rects":[[0,7.05,4.7,9.3],[5.7,7.05,7.7,9.3],[4.4,7.05,6.0,9.3],[7.4,7.05,10.68,9.3],[3.9,9.0,10.8,10.6],[10.5,9.12,12.4,10.6],[0,9.0,4.2,14.7],[4.4,10.4,8.5,14.7],[8.2,10.4,12.1,14.7],[3.8,10.4,4.8,14.7]],"balc":[[1.95,14.75,11.65,15.55]],"c":[2.25,11.75]},{"id":"2","p":3,"net":71,"br":96,"rects":[[21.8,9.12,23.9,10.9],[21.8,10.7,24.2,14.7],[16.2,10.7,22.0,14.7],[19.5,9.12,22.0,10.9],[12.4,9.12,16.5,14.7],[16.1,9.12,19.9,10.9]],"balc":[[12.15,14.75,23.35,15.55]],"c":[14.45,11.75]},{"id":"3","p":4,"net":90,"br":122,"rects":[[24.3,9.12,26.2,10.6],[29.0,7.05,31.0,9.3],[30.7,7.05,32.3,9.3],[32.0,7.05,36.6,9.3],[25.96,7.05,29.3,9.3],[25.9,9.0,32.7,10.6],[32.5,9.0,36.6,14.7],[24.5,10.4,28.4,14.7],[28.1,10.4,32.3,14.7],[31.9,10.4,32.9,14.7]],"balc":[[23.85,14.75,34.65,15.55]],"c":[34.4,11.75]},{"id":"4","p":5,"net":75.5,"br":106,"rects":[[24.4,4.5,28.7,7.04],[28.5,5.4,30.2,7.05],[30.9,5.4,33.5,7.05],[34.1,4.1,36.6,7.05],[24.3,1.2,29.8,4.4],[29.5,1.2,33.0,4.4],[32.7,1.2,36.6,4.4],[28.2,4.1,34.4,5.7],[29.8,5.4,31.3,7.05],[33.1,5.4,34.5,7.05],[24.4,4.0,28.7,4.9]],"balc":[[24.45,0.05,34.65,0.85]],"c":[27.05,2.7]}],"win":[[2.1,1.4,3.6,1.4],[3.9,1.4,5.39,1.4],[8.24,1.4,10.64,1.4],[25.95,1.4,28.34,1.4],[31.2,1.4,32.7,1.4],[32.99,1.4,34.49,1.4],[2.1,14.5,3.6,14.5],[6.7,14.5,8.2,14.5],[9.35,14.5,10.85,14.5],[14.35,14.5,15.85,14.5],[19.25,14.5,20.75,14.5],[22.09,14.5,22.89,14.5],[25.75,14.5,27.25,14.5],[28.39,14.5,29.89,14.5],[32.99,14.5,34.49,14.5]]}};
+const $=s=>document.querySelector(s),IMG=[['out','cephe','Kuzey Blok cephesi'],['out','bulvar','Bulvar girişi'],['out','meydan','Meydan'],['out','kusbakisi','Kuşbakışı'],['out','dogu','Kuzey Blok doğu cephesi'],['out','bahce','Kuzey Blok bahçesi'],['out','guney','Güney Blok cephesi'],['in','ic_ofis','Açık ofis'],['in','ic_yonetici','Yönetici odası'],['in','ic_mutfak','Mutfak'],['in','ic_banyo','Banyo'],['in','ic_asansor','Kat holü'],['in','ic_hol','Kat koridoru'],['gece','gece_bulvar','Gece, bulvar girişi'],['gece','gece_meydan','Gece, meydan']];
+const press=(box,fn)=>box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',!!fn(b)));
+// menu
+const top_=$('#top'),mb=$('#mb'),menu=o=>{top_.classList.toggle('o',o);mb.setAttribute('aria-expanded',o)};mb.onclick=()=>menu(!top_.classList.contains('o'));$('#nav').onclick=()=>menu(false);
+// gallery + lightbox
+let gk='out',li=0;const gl=()=>IMG.filter(x=>x[0]===gk);
+function gal(){const L=gl(),n=L.length,c=i=>n===2?'w':n===7?(i===0?'x':''):'';$('#gal').innerHTML=L.map((x,i)=>`<button data-i="${i}" class="${c(i)}"><img src="img/k_${x[1]}.jpg" ${c(i)==='x'?`srcset="img/k_${x[1]}.jpg 960w, img/${x[1]}.jpg 1920w" sizes="(max-width:1280px) 92vw, 1280px"`:''} loading="lazy" decoding="async" alt="${x[2]}"><span>${x[2]}</span></button>`).join('');press($('#gt'),b=>b.dataset.g===gk)}
+$('#gt').onclick=e=>{const b=e.target.closest('button');if(b){gk=b.dataset.g;gal()}};gal();
+let back=null;const lock=on=>{document.documentElement.style.overflow=on?'hidden':''};
+function lbx(i){const L=gl();li=(i+L.length)%L.length;$('#lim').src=`img/${L[li][1]}.jpg`;$('#lim').alt=L[li][2];$('#lcap').textContent=L[li][2];if(!$('#lbx').classList.contains('on')){back=document.activeElement;$('#lbx').classList.add('on');lock(1);$('#lx').focus()}}
+const lclose=()=>{$('#lbx').classList.remove('on');lock(0);back&&back.focus()};
+$('#gal').onclick=e=>{const b=e.target.closest('button');if(b)lbx(+b.dataset.i)};$('#lp').onclick=()=>lbx(li-1);$('#ln').onclick=()=>lbx(li+1);$('#lx').onclick=lclose;
+addEventListener('keydown',e=>{if(!$('#lbx').classList.contains('on'))return;if(e.key==='Escape')lclose();if(e.key==='ArrowRight')lbx(li+1);if(e.key==='ArrowLeft')lbx(li-1)});
+// offices
+let pb='A',pf=3,pu=null;const fmt=n=>n.toLocaleString('tr-TR',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}),no=u=>(pf-1)*PLAN[pb].units.length+u.p;
+function plan(){const P=PLAN[pb],H=15.6,y=v=>(H-v).toFixed(2),R=(r,c)=>`<rect class="${c}" x="${r[0]}" y="${y(r[3])}" width="${(r[2]-r[0]).toFixed(2)}" height="${(r[3]-r[1]).toFixed(2)}"/>`;
+ $('#pb').innerHTML=['A','B'].map(k=>`<button data-b="${k}" aria-pressed="${k===pb}">${PLAN[k].name}</button>`).join('');
+ $('#pf').innerHTML=Array.from({length:P.floors},(_,i)=>`<button data-f="${i+1}" aria-pressed="${i+1===pf}">${i+1}. kat</button>`).join('');
+ const gd=pb==='A'&&pf===1;
+ $('#plan').innerHTML=`<svg viewBox="-.3 -.3 ${P.W+.6} ${H+.6}" role="group" aria-label="${P.name} ${pf}. kat planı">${P.units.map(u=>`<g class="u" tabindex="0" role="button" data-u="${u.id}" aria-label="Ofis ${no(u)}">${u.balc.filter(r=>!(gd&&r[1]>13)).map(r=>R(r,'b')).join('')}${u.rects.map(r=>R(r,'f')).join('')}</g>`).join('')}<path class="w" d="${P.walls}"/>${P.win.map(w=>`<line class="g" x1="${w[0]}" y1="${y(w[1])}" x2="${w[2]}" y2="${y(w[3])}"/>`).join('')}${P.units.map(u=>`<text x="${u.c[0]}" y="${(H-u.c[1]+.36).toFixed(2)}">${no(u)}</text>`).join('')}</svg>`;
+ pick(pu)}
+function pick(id){const P=PLAN[pb],u=P.units.find(u=>u.id===id);pu=u?id:null;$('#plan').classList.toggle('sel',!!u);$('#plan').querySelectorAll('.u').forEach(g=>{const on=g.dataset.u===pu;g.classList.toggle('on',on);g.setAttribute('aria-pressed',on)});
+ const n=u&&no(u);$('#det').innerHTML=u?`<div><h3>Ofis ${n}</h3><p>${P.name}, ${pf}. kat</p></div><div class="m"><div><b>≈ ${fmt(u.net)} m²</b><span>net alan</span></div><div><b>≈ ${fmt(u.br)} m²</b><span>brüt alan</span></div></div><div class="btns"><button class="btn p" data-d3="unit">3D'de gör</button>${pb==='A'&&n===17?'<button class="btn" data-tv>360° tur</button>':''}</div>`:`<div><h3>${P.name}, ${pf}. kat</h3><p>Bu katta ${P.units.length} ofis var. Ayrıntı için plandan birini seçin.</p></div>`}
+$('#pb').onclick=e=>{const b=e.target.closest('button');if(b){pb=b.dataset.b;pf=Math.min(pf,PLAN[pb].floors);pu=null;plan()}};
+$('#pf').onclick=e=>{const b=e.target.closest('button');if(b){pf=+b.dataset.f;plan()}};
+$('#plan').onclick=e=>{const g=e.target.closest('.u');pick(g?g.dataset.u:null)};$('#plan').onkeydown=e=>{const g=e.target.closest('.u');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.u)}};
+plan();
+// 360 tour and 3D are fetched only when asked for
+const fail=(el,t)=>{el.textContent=t};
+async function tv(){try{const m=await import('./tur.js');lock(1);m.open($('#tv'),()=>lock(0))}catch(e){console.error(e)}}
+let d3busy=false;async function d3(unit){if(d3busy)return;d3busy=true;document.body.classList.add('d3');lock(1);await new Promise(r=>setTimeout(r,40));
+ try{if(!window.__app)await import('./app.js');else window.__app.resume();if(unit)await window.__app.unit(...unit)}catch(e){console.error(e);const t=$('#ltxt');if(t)fail(t,'3D görünüm bu cihazda açılamadı. Siteye dönebilirsiniz.')}d3busy=false}
+$('#brand').onclick=()=>{document.body.classList.remove('d3');lock(0);if(window.__app){window.__app.pause();window.__app.home()}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tv]'),d=e.target.closest('[data-d3]');if(t)tv();else if(d)d3(d.dataset.d3==='unit'?[pb,pf,pu]:null)});
+}
+</script>
+</body>
+</html>
